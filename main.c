@@ -1,1 +1,1 @@
-#define variable 0x01
+#define variable 0x02
